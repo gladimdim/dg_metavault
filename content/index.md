@@ -31,7 +31,7 @@ Public [Omarchy](https://omarchy.org/) tools, plugins, watch apps and Loca Deser
 
 ## [Games](/games/)
 
-My mobile and Steam games in chronological order: from the first Loca Deserta interactive stories to Sloboda, Chumaki, Odesa, SICHA and new worlds in development. [Explore the games, previews and videos →](/games/)
+My mobile and Steam games in chronological order: from the first Loca Deserta interactive stories to Sloboda, Chumaki, Odesa, SICHA and DefendUS. DefendUS is on Google Play. [Explore the games, previews and videos →](/games/) · [[Micro/2026-11-30-001|нотатка про реліз]]
 
 ## [Всесвіт Loca Deserta Sci-Fi](https://gladimdim.github.io/LocaDesertaSciFi)
 
