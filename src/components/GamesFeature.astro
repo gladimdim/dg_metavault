@@ -14,7 +14,7 @@ import { games } from "../data/games"
   </div>
   <div class="game-strip" aria-label="A glimpse of the games">
     {[
-      { id: "sicha", label: "SICHA", detail: "Cross sabres" },
+      { id: "attackthem", label: "Attack Them!", detail: "Now on Google Play" },
       { id: "valka", label: "Valka", detail: "Follow the salt road" },
       { id: "settlers", label: "Settlers", detail: "Reach the stars" },
     ].map((game) => <a href={`/games/#${game.id}`}><img src={`/images/games/${game.id}.webp`} alt="" width="560" height="315" loading="lazy" /><span><strong>{game.label}</strong><small>{game.detail} ↗</small></span></a>)}

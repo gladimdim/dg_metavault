@@ -99,6 +99,13 @@ export const games: Game[] = [
     image: "/images/games/defendus.webp", imageAlt: "DefendUS pixel-art air-defence game artwork",
     website: "https://defendus.locadeserta.com/", platforms: ["Android"], googlePlay: "https://play.google.com/store/apps/details?id=com.gladimdim.defendus", video: "https://defendus.locadeserta.com/assets/hero.mp4",
   },
+  {
+    id: "attackthem", title: "Attack Them!", year: 2026, period: "December 2026",
+    genre: "Tactical strategy", status: "Released",
+    description: "Play through a night mission in 16-bit pixel art, then read eyewitness accounts in the morning feed. All seven missions in the first campaign are free.",
+    image: "/images/games/attackthem.webp", imageAlt: "Attack Them! pixel-art game artwork",
+    website: "https://attackthem.locadeserta.com/", platforms: ["Android"], googlePlay: "https://play.google.com/store/apps/details?id=com.gladimdim.attackthem", video: "https://attackthem.locadeserta.com/assets/hero.mp4",
+  },
 ]
 
 export const gamesNewestFirst = [...games].reverse()
